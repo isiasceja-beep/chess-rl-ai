@@ -1,0 +1,6 @@
+
+
+python-chess
+torch
+numpy
+matplotlib
